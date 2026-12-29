@@ -1,5 +1,5 @@
 <h1 align="center">I'm Omar Mostafa</h1>
-<h3 align="center">Python Full-Stack Engineer focusing on building AI-driven applications</h3>
+<h3 align="center">Full-Stack Software Engineer focusing on building AI-driven applications</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omarkhaledmostafa/" target="_blank">
